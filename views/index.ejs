@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Message Board</title>
+    <style>
+      .message {
+        border: 1px solid #ccc;
+        margin: 10px;
+        padding: 10px;
+        border-radius: 5px;
+      }
+      .open-link {
+        color: blue;
+        text-decoration: underline;
+        cursor: pointer;
+        margin-left: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <% messages.forEach((message, index) => { %>
+    <div class="message">
+      <p>
+        <strong><%=message.user%></strong> says:
+        <a href="/message/<%= index %>" class="open-link">Open</a>
+      </p>
+      <p><%=message.text%></p>
+      <small>Posted on: <%=message.added.toLocaleString()%></small>
+    </div>
+    <% }); %>
+  </body>
+</html>

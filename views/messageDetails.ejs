@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Message Details</title>
+    <style>
+      .message-details {
+        max-width: 600px;
+        margin: 20px auto;
+        padding: 20px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+      }
+      .back-link {
+        display: block;
+        margin: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <a href="/" class="back-link">← Back to Messages</a>
+    <div class="message-details">
+      <h2>Message from <%= message.user %></h2>
+      <p><strong>Message:</strong> <%= message.text %></p>
+      <p><strong>Posted on:</strong> <%= message.added.toLocaleString() %></p>
+    </div>
+  </body>
+</html>
